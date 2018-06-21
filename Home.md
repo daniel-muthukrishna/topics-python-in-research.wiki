@@ -21,6 +21,7 @@ Course Wiki
   If you can do the [following exercises](https://github.com/eml11/topics-python-in-research/wiki/Python-Requirements) then you do not need to come to this part of the course
 
   Exercises  
+  * Install anaconda (or miniconda)
   * Create a family (phylogenic) tree of a chosen animal using class inheritance  
   * Write a program which computes the 100 first Fibonacci numbers and prints them out as a comma and space separated list, splitting the output into lines of as close as possible but no more than 80 characters long. Make sure your Fibonacci-generator is reusable and has unit tests.  
   * Program Conway's Game of Life.
