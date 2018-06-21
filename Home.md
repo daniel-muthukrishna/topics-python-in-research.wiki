@@ -5,6 +5,7 @@ Course Wiki
   If you can do the [following exercises](https://github.com/eml11/topics-python-in-research/wiki/Shell-Requirements) then you do not need to come to this part of the course
 
   Exercises  
+  * Cheat sheet: http://cheat-sheets.s3.amazonaws.com/for-mobile/linux-commands-cheat-sheet-new.pdf
   * Remove LaTeX compilation by-products (i.e. files ending in _.log_
     and _.aux_) in a directory hierarchy which is 10 levels deep (hint:
     _find_).
