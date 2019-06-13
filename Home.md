@@ -34,22 +34,29 @@ Course Wiki
     1. On your own
     2. numpy functions
     3. h5py  
- 
-  **Afternoon** [Data Visualisation](https://github.com/eml11/topics-python-in-research/blob/master/visualisation.org)  
+
+[Data Visualisation](https://github.com/eml11/topics-python-in-research/blob/master/visualisation.org)  
   Exercises  
   * Save a datacube to a HDF5 file which can be read in by Paraview
   * Animate Conway's Game of Life   
-
-## **DAY 4**  
-  **Morning** [Principal Component Analysis, Fast Fourier Transforms, Convolution](https://github.com/eml11/topics-python-in-research/blob/master/mcmc_and_stats.pdf)  
+  
+**Afternoon** [Principal Component Analysis, Fast Fourier Transforms, Convolution](https://github.com/eml11/topics-python-in-research/blob/master/mcmc_and_stats.pdf)  
   Exercises  
   * Look at Scipy.Stats and write a hypothesis test if this is relevant to your project  
   * Use data_generator.py in [sample-answers](https://github.com/eml11/topics-python-in-research/tree/master/sample-answers) to generate sample data and preform Principal Component Analysis on this.
   * Use convolution with a window function to improve the algorithm to calculate Conway's Game of Life.
 
-  **Afternoon** [Markov Chains, Monti-Carlo](https://github.com/eml11/topics-python-in-research/blob/master/mcmc_and_stats.pdf)  
+
+## **DAY 4**  
+  **Morning** [Markov Chains, Monti-Carlo](https://github.com/eml11/topics-python-in-research/blob/master/mcmc_and_stats.pdf)  
   Also
   * Additional Notes [mcmc.pdf](https://github.com/eml11/topics-python-in-research/blob/master/mcmc.pdf)/[mcmc.ipynb](https://github.com/eml11/topics-python-in-research/blob/master/mcmc.ipynb)
+
+  **Afternoon** [Machine Learning]  
+  Exercises  
+  * Run classifiers with scikitlearn
+  * Build Convolutional Neural Network and classify handwritten digits with Tensorflow
+
 
   Exercises  
   * Write hypothesis test using scipy.stats
@@ -57,10 +64,10 @@ Course Wiki
   * Sample a square or finite domain uniformly    
 
 ## **DAY 5**
-  **Morning** [Machine Learning]  
+  **Morning** [Optimisation](https://github.com/eml11/topics-python-in-research/blob/master/optimisation.pdf)  
   Exercises  
-  * Run classifiers with scikitlearn
-  * Build Convolutional Neural Network and classify handwritten digits with Tensorflow
+  * Implement the steepest decent algorithm
+  * Use to find Minimum of Rosenbrock Function
 
   **Afternoon** Continue machine learning and if time:
 [Integration, ODEs, PDEs](https://github.com/eml11/topics-python-in-research/blob/master/ode_pde.ipynb)  
