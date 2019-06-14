@@ -60,8 +60,8 @@ Course Wiki
 
   **Afternoon** [Machine Learning]  
   Exercises  
-  * Run classifiers with scikitlearn
-  * Build Convolutional Neural Network and classify handwritten digits with Tensorflow
+  * Run classifiers with scikitlearn:https://keras.io/examples/mnist_cnn/
+  * Build Convolutional Neural Network and classify handwritten digits with Tensorflow: https://keras.io/examples/mnist_cnn/
  
 
 ## **DAY 5**
