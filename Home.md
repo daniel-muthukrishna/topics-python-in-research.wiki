@@ -59,10 +59,13 @@ Course Wiki
 
 
   **Afternoon** [Machine Learning] 
+  * [Classify Iris dataset with Random Forest](https://chrisalbon.com/machine_learning/trees_and_forests/random_forest_classifier_example/)
+  * Build Convolutional Neural Network and [classify handwritten digits with Keras/Tensorflow](https://keras.io/examples/mnist_cnn/)
   * ML tutorial: https://www.tutorialspoint.com/machine_learning_with_python 
   Exercises  
-  * Run classifiers with scikitlearn: https://scikit-learn.org
-  * Build Convolutional Neural Network and classify handwritten digits with Tensorflow: https://keras.io/examples/mnist_cnn/
+  * Run classifiers with [scikitlearn](https://scikit-learn.org)
+  * [Compare classifier performance with scikit learn](https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html): 
+  * [Write your own Neural network from scratch](https://towardsdatascience.com/how-to-build-your-own-neural-network-from-scratch-in-python-68998a08e4f6)
  
 
 ## **DAY 5**
