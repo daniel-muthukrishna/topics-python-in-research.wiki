@@ -58,7 +58,8 @@ Course Wiki
   * Sample a square or finite domain uniformly   
 
 
-  **Afternoon** [Machine Learning]  
+  **Afternoon** [Machine Learning] 
+  * ML tutorial: https://www.tutorialspoint.com/machine_learning_with_python 
   Exercises  
   * Run classifiers with scikitlearn:https://keras.io/examples/mnist_cnn/
   * Build Convolutional Neural Network and classify handwritten digits with Tensorflow: https://keras.io/examples/mnist_cnn/
