@@ -61,7 +61,7 @@ Course Wiki
   **Afternoon** [Machine Learning] 
   * ML tutorial: https://www.tutorialspoint.com/machine_learning_with_python 
   Exercises  
-  * Run classifiers with scikitlearn:https://keras.io/examples/mnist_cnn/
+  * Run classifiers with scikitlearn: https://scikit-learn.org
   * Build Convolutional Neural Network and classify handwritten digits with Tensorflow: https://keras.io/examples/mnist_cnn/
  
 
