@@ -62,6 +62,7 @@ Course Wiki
   * [Random Forest classifier example](https://github.com/WillKoehrsen/Machine-Learning-Projects/blob/master/Random%20Forest%20Tutorial.ipynb)
   * Build Convolutional Neural Network and [classify handwritten digits with Keras/Tensorflow](https://keras.io/examples/mnist_cnn/)
   * ML tutorial: https://www.tutorialspoint.com/machine_learning_with_python 
+
   Exercises  
   * [Compare classifier performance with scikit learn](https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html)
   * [Classify Iris dataset with Random Forest](https://chrisalbon.com/machine_learning/trees_and_forests/random_forest_classifier_example/)
